@@ -287,6 +287,7 @@ add_subdirectory(mpl)
 add_subdirectory(par)
 add_subdirectory(est)
 add_subdirectory(syn)
+add_subdirectory(cod)
 add_subdirectory(web)
 add_subdirectory(wmk)
 
@@ -361,6 +362,7 @@ target_link_libraries(openroad
   syn
   web
   wmk
+  cod
   gui
   cli_completer
   linenoise

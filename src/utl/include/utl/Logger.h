@@ -49,6 +49,7 @@ class Progress;
   X(ANT)                \
   X(CGT)                \
   X(CHK)                \
+  X(COD)                \
   X(CTS)                \
   X(CUT)                \
   X(DFT)                \
