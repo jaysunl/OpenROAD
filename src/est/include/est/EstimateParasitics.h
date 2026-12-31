@@ -147,6 +147,8 @@ class EstimateParasitics : public sta::dbStaState, public ParasiticsService
   double wireClkCapacitance(const sta::Scene* scene) const;
   double wireClkHCapacitance(const sta::Scene* scene) const;
   double wireClkVCapacitance(const sta::Scene* scene) const;
+  // Resistance between a pin and the Steiner tree when no wire layer is set.
+  double computeAverageCutResistance(sta::Scene* scene);
   void estimateParasitics(ParasiticsSrc src);
   void estimateParasitics(ParasiticsSrc src,
                           std::map<sta::Scene*, std::ostream*>& spef_streams);
@@ -247,7 +249,6 @@ class EstimateParasitics : public sta::dbStaState, public ParasiticsService
   bool isPadPin(const sta::Pin* pin) const;
   bool isPad(const sta::Instance* inst) const;
   odb::dbTechLayer* getPinLayer(const sta::Pin* pin);
-  double computeAverageCutResistance(sta::Scene* scene);
   void parasiticNodeConnectPins(sta::Parasitics* parasitics,
                                 sta::Parasitic* parasitic,
                                 sta::ParasiticNode* node,

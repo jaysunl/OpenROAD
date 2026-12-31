@@ -49,7 +49,6 @@ class Progress;
   X(ANT)                \
   X(CGT)                \
   X(CHK)                \
-  X(COD)                \
   X(CTS)                \
   X(CUT)                \
   X(DFT)                \
@@ -66,6 +65,7 @@ class Progress;
   X(IFP)                \
   X(MPL)                \
   X(ODB)                \
+  X(OPT)                \
   X(ORD)                \
   X(PAD)                \
   X(PAR)                \

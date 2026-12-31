@@ -1,7 +1,7 @@
 [submodule "module/OpenSTA"]
 	path = src/sta
 	url = https://github.com/jaysunl/OpenSTA.git
-	branch = ispd27
+	branch = ispd27-tool
 [submodule "src/abc"]
 	path = third-party/abc
 	url = ../../The-OpenROAD-Project/abc.git

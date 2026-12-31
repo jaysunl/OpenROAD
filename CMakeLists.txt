@@ -75,6 +75,9 @@ option(ENABLE_TESTS "Enable OpenROAD tests" ON)
 # how individual subsystems wire their GPU sources.
 option(ENABLE_GPU "Enable GPU acceleration via Kokkos" OFF)
 
+# GPU timer of opt_design. Needs nvcc, but not Kokkos.
+option(ENABLE_OPT_CUDA "Build the CUDA timer of the opt module" OFF)
+
 # Allow enabling address sanitizer
 option(ASAN "Enable Address Sanitizer" OFF)
 
@@ -129,6 +132,10 @@ endif()
 # and are loaded only when the user opts in via ENABLE_GPU=ON.
 if(ENABLE_GPU)
   include(KokkosBackend)
+endif()
+
+if(ENABLE_OPT_CUDA)
+  enable_language(CUDA)
 endif()
 
 if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")

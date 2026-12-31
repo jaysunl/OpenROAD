@@ -1,0 +1,11 @@
+[INFO ODB-0227] LEF file: Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+[INFO ODB-0128] Design: repair_drv
+[INFO ODB-0130]     Created 2 pins.
+[INFO ODB-0131]     Created 25 components and 150 component-terminals.
+[INFO ODB-0133]     Created 3 nets and 51 connections.
+[ERROR OPT-0025] opt_design requires -post_cts.
+OPT-0025
+[ERROR OPT-0027] -setup_moves must be size, swap, buffer or move.
+OPT-0027
+[ERROR STA-0574] -max_iterations '-1' is not a positive integer.
+STA-0574

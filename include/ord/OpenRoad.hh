@@ -139,8 +139,8 @@ namespace wmk {
 class Watermark;
 }
 
-namespace cod {
-class ClockOptDesign;
+namespace opt {
+class OptDesign;
 }
 
 namespace ord {
@@ -196,7 +196,7 @@ class OpenRoad
   {
     return estimate_parasitics_;
   }
-  cod::ClockOptDesign* getClockOptDesign() { return clock_opt_design_; }
+  opt::OptDesign* getOptDesign() { return opt_design_; }
   web::WebServer* getWebServer() { return web_server_; }
   syn::Synthesis* getSynthesis() { return synthesis_; }
   wmk::Watermark* getWatermark() { return watermark_; }
@@ -304,7 +304,7 @@ class OpenRoad
   stt::SteinerTreeBuilder* stt_builder_ = nullptr;
   dft::Dft* dft_ = nullptr;
   est::EstimateParasitics* estimate_parasitics_ = nullptr;
-  cod::ClockOptDesign* clock_opt_design_ = nullptr;
+  opt::OptDesign* opt_design_ = nullptr;
   web::WebServer* web_server_ = nullptr;
   syn::Synthesis* synthesis_ = nullptr;
   wmk::Watermark* watermark_ = nullptr;

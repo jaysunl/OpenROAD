@@ -25,8 +25,6 @@
 #include "ant/MakeAntennaChecker.hh"
 #include "cgt/ClockGating.h"
 #include "cgt/MakeClockGating.h"
-#include "cod/ClockOptDesign.h"
-#include "cod/MakeClockOptDesign.h"
 #include "cts/MakeTritoncts.h"
 #include "cts/TritonCTS.h"
 #include "db_sta/MakeDbSta.hh"
@@ -63,6 +61,8 @@
 #include "odb/defout.h"
 #include "odb/lefin.h"
 #include "odb/lefout.h"
+#include "opt/MakeOptDesign.h"
+#include "opt/OptDesign.h"
 #include "ord/InitOpenRoad.hh"
 #include "pad/MakeICeWall.h"
 #include "par/MakePartitionMgr.h"
@@ -158,7 +158,7 @@ OpenRoad::~OpenRoad()
   delete stt_builder_;
   delete dft_;
   delete estimate_parasitics_;
-  delete clock_opt_design_;
+  delete opt_design_;
   delete watermark_;
   delete logger_;
   delete verilog_reader_;
@@ -279,7 +279,8 @@ void OpenRoad::init(Tcl_Interp* tcl_interp,
   icewall_ = new pad::ICeWall(db_, logger_);
   dft_ = new dft::Dft(db_, sta_, logger_);
   example_ = new exa::Example(db_, logger_);
-  clock_opt_design_ = new cod::ClockOptDesign(db_, sta_, opendp_, estimate_parasitics_, logger_);
+  opt_design_
+      = new opt::OptDesign(db_, sta_, opendp_, estimate_parasitics_, logger_);
   web_server_ = new web::WebServer(db_, sta_, logger_, tcl_interp);
   watermark_
       = new wmk::Watermark(db_, sta_, opendp_, estimate_parasitics_, logger_);
@@ -322,7 +323,7 @@ void OpenRoad::init(Tcl_Interp* tcl_interp,
   dst::initDistributed(tcl_interp);
   stt::initSteinerTreeBuilder(tcl_interp);
   dft::initDft(tcl_interp);
-  cod::initClockOptDesign(tcl_interp);
+  opt::initOptDesign(tcl_interp);
   est::initTcl(tcl_interp);
   web::initWeb(tcl_interp);
   wmk::initWatermark(tcl_interp);

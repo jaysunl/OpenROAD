@@ -1,0 +1,31 @@
+[INFO ODB-0227] LEF file: Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+[INFO ODB-0128] Design: repair_setup
+[INFO ODB-0130]     Created 3 pins.
+[INFO ODB-0131]     Created 15 components and 80 component-terminals.
+[INFO ODB-0133]     Created 11 nets and 35 connections.
+worst slack max -0.04
+tns max -0.04
+[INFO OPT-0002] Running opt_design -post_cts on repair_setup (15 instances).
+[INFO OPT-0003] Begin DRV fixing.
+[INFO OPT-0013] Pass 1: 0 drivers with DRV violations (10% margin).
+[INFO OPT-0014] Inserted 0 buffers on 0 nets.
+[INFO OPT-0015] Upsized 0 cells.
+[INFO OPT-0016] Downsized 0 cells.
+[INFO OPT-0017] Could not fix 0 nets.
+[INFO OPT-0003] Begin setup fixing.
+[INFO OPT-0023] Timing fixing runs on the CPU with 7 sizable cells and 30030 sizing moves.
+Values per scene are default. Power in mW.
+Iter   Size  Swap Insert Remove  Move    Gain |                   WNS (ps) |                         TNS (ns) |               Switching |                 Dynamic |              Leakage
+   0      0     0      0      0     0  0.0000 |                      -42.2 |                            -0.04 |                    0.01 |                    0.21 |               0.0007
+   1      0     0      2      0     0  2.0153 |                        0.0 |                             0.00 |                    0.01 |                    0.21 |               0.0008
+[INFO OPT-0003] Begin hold fixing.
+Iter   Size  Swap Insert Remove |     Hold WNS (ps) |           Hold TNS (ns) |            Hold ends |             Setup WNS (ps) |                   Setup TNS (ns) |                 Dynamic |              Leakage
+   0      0     0      0      0 |               0.0 |                   0.000 |                    0 |                        0.0 |                             0.00 |                    0.21 |               0.0008
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 471.3 -> 471.3 u (+0.0 %).
+[INFO OPT-0024] Changed the size or VT of 0 cells.
+[INFO OPT-0026] Swapped pins of 0 cells.
+[INFO OPT-0028] Inserted 2 and removed 0 buffers and inverters.
+[INFO OPT-0032] Inserted 0 buffers and inverters for hold.
+[INFO OPT-0031] Moved 0 cells.
+worst slack max 0.01
+tns max 0.00
