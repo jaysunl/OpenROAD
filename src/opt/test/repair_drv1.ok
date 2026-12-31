@@ -1,26 +1,20 @@
 [INFO ODB-0227] LEF file: Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
-[INFO ODB-0128] Design: repair_drv
+[INFO ODB-0128] Design: reg1
 [INFO ODB-0130]     Created 2 pins.
-[INFO ODB-0131]     Created 25 components and 150 component-terminals.
-[INFO ODB-0133]     Created 3 nets and 51 connections.
-max slew
+[INFO ODB-0131]     Created 17 components and 92 component-terminals.
+[INFO ODB-0133]     Created 8 nets and 35 connections.
+max fanout
 
-Pin                                    Limit    Slew   Slack
-------------------------------------------------------------
-r1/Q                                    0.20    0.22   -0.02 (VIOLATED)
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+r1/Q                                      4     11     -7 (VIOLATED)
 
-max capacitance
-
-Pin                                    Limit     Cap   Slack
-------------------------------------------------------------
-r1/Q                                   60.73  104.44  -43.71 (VIOLATED)
-
-[INFO OPT-0002] Running opt_design -post_cts -drv on repair_drv (25 instances).
+[INFO OPT-0002] Running opt_design -post_cts -drv on reg1 (17 instances).
 [INFO OPT-0003] Begin DRV fixing.
 [INFO OPT-0013] Pass 1: 1 drivers with DRV violations (10% margin).
 [INFO OPT-0013] Pass 2: 0 drivers with DRV violations (10% margin).
-[INFO DPL-0501] Legalized with 2 moves: displacement total 1.5 u, max 1.3 u; HPWL 856.0 -> 857.3 u (+0.2 %).
-[INFO OPT-0014] Inserted 2 buffers on 1 nets.
+[INFO DPL-0501] Legalized with 22 moves: displacement total 12.2 u, max 5.6 u; HPWL 75.4 -> 79.8 u (+5.8 %).
+[INFO OPT-0014] Inserted 3 buffers on 1 nets.
 [INFO OPT-0015] Upsized 0 cells.
 [INFO OPT-0016] Downsized 0 cells.
 [INFO OPT-0017] Could not fix 0 nets.

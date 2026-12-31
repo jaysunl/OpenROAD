@@ -6,7 +6,7 @@ suppress_message OPT 29
 
 read_liberty Nangate45/Nangate45_typ.lib
 read_lef Nangate45/Nangate45.lef
-read_def repair_hold1.def
+read_def ../../rsz/test/repair_hold1.def
 create_clock -period 2 clk
 set_propagated_clock clk
 
